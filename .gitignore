@@ -1,0 +1,19 @@
+# Gradle files
+.gradle/
+build/
+kotlin-js-store/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Local configuration
+config/database.properties
+!config/database.properties.example
+
+# OS specific files
+.DS_Store
+Thumbs.db
