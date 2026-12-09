@@ -17,3 +17,6 @@ config/database.properties
 # OS specific files
 .DS_Store
 Thumbs.db
+
+# Build logs
+*_log.txt
